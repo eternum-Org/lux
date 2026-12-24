@@ -3,7 +3,7 @@
 # Pensado para invocarse manualmente o desde cron; no requiere una terminal
 # interactiva salvo para restaurar, que si pide confirmacion.
 #
-# Issue: wefaber/eternum#77
+# Issue: Eternum-Org/eternum#77
 # Documentado en: 05-ADMIN-SO/E2/RutinasBackup.md
 
 set -euo pipefail

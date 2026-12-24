@@ -28,7 +28,7 @@ jobs:
         run: |
           bash /home/hermes/deploy/generic.sh \
             "lux.eternum.lat" \
-            "https://github.com/wefaber/lux.git"
+            "https://github.com/Eternum-Org/lux.git"
 
       - name: Verificar publicacion
         env:

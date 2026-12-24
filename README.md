@@ -104,7 +104,7 @@ No `features/` component contains business logic: it is always delegated to hook
 
 ```bash
 # Clone
-git clone https://github.com/wefaber/lux.git
+git clone https://github.com/Eternum-Org/lux.git
 cd lux
 
 # Install dependencies
