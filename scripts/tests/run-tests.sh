@@ -10,7 +10,7 @@
 # pruebas de base de datos se saltan solas si no hay un PostgreSQL accesible,
 # para que la suite siga sirviendo en una maquina de desarrollo.
 #
-# Issues: wefaber/eternum#75, #77, #78
+# Issues: Eternum-Org/eternum#75, #77, #78
 
 set -uo pipefail
 

@@ -4,7 +4,7 @@
 # `usuario` de PostgreSQL). Cubre alta, baja, modificacion y listado de
 # cuentas de sistema, invocado por admin.sh.
 #
-# Issue: wefaber/eternum#78
+# Issue: Eternum-Org/eternum#78
 # Documentado en: 05-ADMIN-SO/E2/Scripts-Bash-V1.md
 
 # Requiere que comun.sh ya este cargado por quien invoca este modulo.

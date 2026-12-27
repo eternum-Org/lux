@@ -1,7 +1,7 @@
 # /etc/cron.d/sgrsi-backup — Rutina de respaldo de la base de datos del SGRSI.
 #
 # Se instala con: sudo ./backup.sh instalar-cron
-# Issue: wefaber/eternum#77 · Documentado en 05-ADMIN-SO/E2/RutinasBackup.md
+# Issue: Eternum-Org/eternum#77 · Documentado en 05-ADMIN-SO/E2/RutinasBackup.md
 #
 # Se versiona el archivo en el repositorio en vez de editar el crontab del
 # usuario a mano, para que la programacion del respaldo quede bajo control de

@@ -3,7 +3,7 @@
 # administracion del SGRSI (Lux). Ningun modulo implementa su propio logging
 # ni su propio manejo de errores: todos incluyen este archivo con `source`.
 #
-# Issue: wefaber/eternum#78
+# Issue: Eternum-Org/eternum#78
 # Documentado en: 05-ADMIN-SO/E2/Scripts-Bash-V1.md
 
 set -euo pipefail

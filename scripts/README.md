@@ -5,9 +5,9 @@ correspondientes a la segunda entrega de Administración de Sistemas Operativos.
 
 | Issue | Criterio de rúbrica | Archivos |
 |---|---|---|
-| [#75](https://github.com/wefaber/eternum/issues/75) | Configuración del servicio SSH | `lib/ssh.sh` |
-| [#77](https://github.com/wefaber/eternum/issues/77) | Rutinas de backup y scripts | `backup.sh`, `cron/sgrsi-backup` |
-| [#78](https://github.com/wefaber/eternum/issues/78) | Script de administración modular | `admin.sh`, `lib/*.sh` |
+| [#75](https://github.com/Eternum-Org/eternum/issues/75) | Configuración del servicio SSH | `lib/ssh.sh` |
+| [#77](https://github.com/Eternum-Org/eternum/issues/77) | Rutinas de backup y scripts | `backup.sh`, `cron/sgrsi-backup` |
+| [#78](https://github.com/Eternum-Org/eternum/issues/78) | Script de administración modular | `admin.sh`, `lib/*.sh` |
 
 ## Estructura
 
@@ -90,7 +90,7 @@ Linter: `shellcheck --shell=bash --external-sources admin.sh backup.sh lib/*.sh 
 
 ## Documentación
 
-El diseño y las decisiones están en el vault (`wefaber/ethernum-obsidian`):
+El diseño y las decisiones están en el vault (`Eternum-Org/eternum-obsidian`):
 
 - `05-ADMIN-SO/E2/Scripts-Bash-V1.md` — estructura modular y despachador
 - `05-ADMIN-SO/E2/RutinasBackup.md` — medios de respaldo, retención y cron

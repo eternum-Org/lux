@@ -4,7 +4,7 @@
 # contrasena, puerto no estandar, acceso restringido por grupo) y administra
 # las llaves publicas del equipo.
 #
-# Issue: wefaber/eternum#75
+# Issue: Eternum-Org/eternum#75
 # Documentado en: 05-ADMIN-SO/E2/SSH-Configuracion.md
 
 # Requiere que comun.sh ya este cargado por quien invoca este modulo.
